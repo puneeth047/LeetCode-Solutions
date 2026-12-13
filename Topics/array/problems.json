@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:25:56.669Z",
+  "updatedAt": "2026-12-13T16:26:10.608Z",
   "problems": [
     {
       "frontendId": "1",
@@ -564,6 +564,26 @@
           "path": "0216-combination-sum-iii/0216-combination-sum-iii.java",
           "sha": "d338a235d1526bb04d538e556639332038ccf678",
           "lastSyncedAt": "2026-12-13T16:11:50.314Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "0240-search-a-2d-matrix-ii/",
+      "readmePath": "0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0240-search-a-2d-matrix-ii.java",
+          "path": "0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.java",
+          "sha": "5880142f548a166599a3f501d4c03a49ed467b2a",
+          "lastSyncedAt": "2026-12-13T16:26:10.608Z"
         }
       ]
     },
