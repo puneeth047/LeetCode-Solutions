@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T16:12:39.671Z",
+  "updatedAt": "2026-12-13T16:14:10.814Z",
   "problems": [
     {
       "frontendId": "37",
@@ -24,6 +24,26 @@
           "path": "0037-sudoku-solver/0037-sudoku-solver.java",
           "sha": "61f892c8d76cd4f95ba4987a8c862a0d8527eeef",
           "lastSyncedAt": "2026-12-13T16:12:00.765Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "0138-copy-list-with-random-pointer/",
+      "readmePath": "0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0138-copy-list-with-random-pointer.java",
+          "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+          "sha": "88b9ef0416c1274c9db6eeeca698596c44058d30",
+          "lastSyncedAt": "2026-12-13T16:14:10.814Z"
         }
       ]
     },
