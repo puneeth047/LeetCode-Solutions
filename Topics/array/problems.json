@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:10:13.650Z",
+  "updatedAt": "2026-12-13T16:10:31.674Z",
   "problems": [
     {
       "frontendId": "33",
@@ -204,6 +204,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "a2aed57eb2a6796d058ee8e476938dc176538862",
           "lastSyncedAt": "2026-12-13T16:08:47.429Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0349-intersection-of-two-arrays.java",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
+          "sha": "3737f61f79dc99ef8fd11ae5e405a90fecd754d2",
+          "lastSyncedAt": "2026-12-13T16:10:31.674Z"
         }
       ]
     },
