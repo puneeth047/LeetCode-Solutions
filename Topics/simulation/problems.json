@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-13T16:22:29.205Z",
+  "updatedAt": "2026-12-13T16:23:00.332Z",
   "problems": [
     {
       "frontendId": "67",
@@ -84,6 +84,26 @@
           "path": "3069-distribute-elements-into-two-arrays-i/3069-distribute-elements-into-two-arrays-i.java",
           "sha": "2ef984deb21cb7a61bb2a5f8508f0ef3bf6cd9d0",
           "lastSyncedAt": "2026-12-13T16:22:29.205Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4020",
+      "title": "Elevator Requests I",
+      "slug": "elevator-requests-i",
+      "problemName": "4020-elevator-requests-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/elevator-requests-i/",
+      "folderPath": "4020-elevator-requests-i/",
+      "readmePath": "4020-elevator-requests-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "4020-elevator-requests-i.java",
+          "path": "4020-elevator-requests-i/4020-elevator-requests-i.java",
+          "sha": "c13686b25a8e4cd4f71efe852e2c42335cb424a2",
+          "lastSyncedAt": "2026-12-13T16:23:00.332Z"
         }
       ]
     }
