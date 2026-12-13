@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:13:21.661Z",
+  "updatedAt": "2026-12-13T16:13:35.582Z",
   "problems": [
     {
       "frontendId": "33",
@@ -164,6 +164,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "0ac62c0821e1d15e3423767a36d18f388b72ea15",
           "lastSyncedAt": "2026-12-13T16:13:09.774Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "0078-subsets/",
+      "readmePath": "0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "0078-subsets/0078-subsets.java",
+          "sha": "44653e34015d673edcabe856fb55dddb23fcfa2e",
+          "lastSyncedAt": "2026-12-13T16:13:35.582Z"
         }
       ]
     },
