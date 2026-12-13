@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T16:17:35.616Z",
+  "updatedAt": "2026-12-13T16:20:39.938Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "88b9ef0416c1274c9db6eeeca698596c44058d30",
           "lastSyncedAt": "2026-12-13T16:14:10.814Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "0160-intersection-of-two-linked-lists/",
+      "readmePath": "0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0160-intersection-of-two-linked-lists.java",
+          "path": "0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+          "sha": "28deb2119d4814a6cc85ded5920f8521a922796f",
+          "lastSyncedAt": "2026-12-13T16:20:39.938Z"
         }
       ]
     },
