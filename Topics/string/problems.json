@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T16:06:40.249Z",
+  "updatedAt": "2026-12-13T16:07:01.138Z",
   "problems": [
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "0242-valid-anagram/",
+      "readmePath": "0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "eb65723168119ba805246a7d33dab98c5452f4a8",
+          "lastSyncedAt": "2026-12-13T16:07:01.138Z"
+        }
+      ]
+    },
     {
       "frontendId": "709",
       "title": "To Lower Case",
