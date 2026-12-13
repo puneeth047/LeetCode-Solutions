@@ -1,0 +1,82 @@
+name: Categorize solutions
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: categorize
+  cancel-in-progress: false
+
+jobs:
+  categorize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build CATEGORIES.md
+        run: |
+          python3 - <<'PY'
+          import json, os, re, time, urllib.request
+
+          CACHE = '.github/categories.json'
+          QUERY = 'query q($s:String!){question(titleSlug:$s){difficulty topicTags{name}}}'
+          cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+          folders = sorted(d for d in os.listdir('.') if os.path.isdir(d) and re.match(r'\d+-', d))
+
+          def fetch(slug):
+              body = json.dumps({'query': QUERY, 'variables': {'s': slug}}).encode()
+              req = urllib.request.Request('https://leetcode.com/graphql', body, {
+                  'Content-Type': 'application/json',
+                  'Referer': 'https://leetcode.com',
+                  'User-Agent': 'Mozilla/5.0'})
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  q = json.load(r)['data']['question']
+              return {'difficulty': q['difficulty'], 'topics': [t['name'] for t in q['topicTags']]}
+
+          failed = 0
+          for folder in folders:
+              if folder in cache:
+                  continue
+              try:
+                  cache[folder] = fetch(folder.split('-', 1)[1])
+                  time.sleep(0.5)
+              except Exception as e:
+                  failed += 1
+                  print('Skipped', folder, e)
+
+          topics = {}
+          for folder in folders:
+              info = cache.get(folder)
+              if info:
+                  for name in info['topics'] or ['Other']:
+                      topics.setdefault(name, []).append((folder, info['difficulty']))
+
+          out = ['# Solutions by topic', '']
+          for name in sorted(topics):
+              out += [f'<details><summary><b>{name}</b> ({len(topics[name])})</summary>', '',
+                      '| Problem | Difficulty |', '|---|---|']
+              out += [f'| [{f}](./{f}) | {d} |' for f, d in topics[name]]
+              out += ['', '</details>', '']
+
+          os.makedirs('.github', exist_ok=True)
+          json.dump(cache, open(CACHE, 'w'), indent=1, sort_keys=True)
+          open('CATEGORIES.md', 'w').write('\n'.join(out))
+          print(len(folders), 'folders,', failed, 'failed')
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CATEGORIES.md .github/categories.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update topic categories"
+          git pull --rebase origin main
+          git push origin main
