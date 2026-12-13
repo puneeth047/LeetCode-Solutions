@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-13T16:22:43.912Z",
+  "updatedAt": "2026-12-13T16:24:51.292Z",
   "problems": [
     {
       "frontendId": "15",
@@ -204,6 +204,26 @@
           "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.java",
           "sha": "6f59351478be200c906f606bd30f7570f38110cc",
           "lastSyncedAt": "2026-12-13T16:22:43.912Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3731",
+      "title": "Find Missing Elements",
+      "slug": "find-missing-elements",
+      "problemName": "3731-find-missing-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-elements/",
+      "folderPath": "3731-find-missing-elements/",
+      "readmePath": "3731-find-missing-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3731-find-missing-elements.java",
+          "path": "3731-find-missing-elements/3731-find-missing-elements.java",
+          "sha": "33e9f340500a90fd1e24517ffb40e872b95add01",
+          "lastSyncedAt": "2026-12-13T16:24:51.292Z"
         }
       ]
     }
