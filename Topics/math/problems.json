@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T16:20:18.843Z",
+  "updatedAt": "2026-12-13T16:23:39.245Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.java",
           "sha": "48ea3cb7104db3c53191fd4a495cd44ba1751650",
           "lastSyncedAt": "2026-12-13T16:15:18.397Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "13",
+      "title": "Roman to Integer",
+      "slug": "roman-to-integer",
+      "problemName": "0013-roman-to-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/roman-to-integer/",
+      "folderPath": "0013-roman-to-integer/",
+      "readmePath": "0013-roman-to-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0013-roman-to-integer.java",
+          "path": "0013-roman-to-integer/0013-roman-to-integer.java",
+          "sha": "8655700e0fe1096373c08fd7a8d14ffb4083a5f7",
+          "lastSyncedAt": "2026-12-13T16:23:39.245Z"
         }
       ]
     },
