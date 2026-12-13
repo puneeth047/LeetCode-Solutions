@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:14:30.678Z",
+  "updatedAt": "2026-12-13T16:14:39.071Z",
   "problems": [
     {
       "frontendId": "33",
@@ -484,6 +484,26 @@
           "path": "0455-assign-cookies/0455-assign-cookies.java",
           "sha": "b3385c11669d4e0281de76e0efd43e106eb015bd",
           "lastSyncedAt": "2026-12-13T16:11:32.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "problemName": "0912-sort-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-an-array/",
+      "folderPath": "0912-sort-an-array/",
+      "readmePath": "0912-sort-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0912-sort-an-array.java",
+          "path": "0912-sort-an-array/0912-sort-an-array.java",
+          "sha": "b9ec7ca98f5ac0f41624c1d6bec7d0adf7e7f794",
+          "lastSyncedAt": "2026-12-13T16:14:39.071Z"
         }
       ]
     },
