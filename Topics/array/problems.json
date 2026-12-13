@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:06:04.206Z",
+  "updatedAt": "2026-12-13T16:06:31.233Z",
   "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "0136-single-number/",
+      "readmePath": "0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "0136-single-number/0136-single-number.java",
+          "sha": "94267c6189cef749198c619baa3323811d004fd6",
+          "lastSyncedAt": "2026-12-13T16:06:31.233Z"
+        }
+      ]
+    },
     {
       "frontendId": "260",
       "title": "Single Number III",
