@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-13T16:19:03.271Z",
+  "updatedAt": "2026-12-13T16:20:05.892Z",
   "problems": [
     {
       "frontendId": "2",
@@ -224,6 +224,26 @@
           "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
           "sha": "b3ea3e403a07fea70249260e3acdc56acb551ec7",
           "lastSyncedAt": "2026-12-13T16:18:01.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1922",
+      "title": "Count Good Numbers",
+      "slug": "count-good-numbers",
+      "problemName": "1922-count-good-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-numbers/",
+      "folderPath": "1922-count-good-numbers/",
+      "readmePath": "1922-count-good-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1922-count-good-numbers.java",
+          "path": "1922-count-good-numbers/1922-count-good-numbers.java",
+          "sha": "92ae6bea9b1be6d8a3addc91c83633b43eb947b0",
+          "lastSyncedAt": "2026-12-13T16:20:05.892Z"
         }
       ]
     }
