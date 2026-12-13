@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T16:07:01.138Z",
+  "updatedAt": "2026-12-13T16:07:53.360Z",
   "problems": [
     {
       "frontendId": "242",
@@ -24,6 +24,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.java",
           "sha": "eb65723168119ba805246a7d33dab98c5452f4a8",
           "lastSyncedAt": "2026-12-13T16:07:01.138Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "problemName": "0657-robot-return-to-origin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/robot-return-to-origin/",
+      "folderPath": "0657-robot-return-to-origin/",
+      "readmePath": "0657-robot-return-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0657-robot-return-to-origin.java",
+          "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.java",
+          "sha": "489c57c6fee7e976ecb246f891846e920e507b2e",
+          "lastSyncedAt": "2026-12-13T16:07:53.360Z"
         }
       ]
     },
