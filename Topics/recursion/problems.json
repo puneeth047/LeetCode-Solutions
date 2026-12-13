@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-13T16:20:18.843Z",
+  "updatedAt": "2026-12-13T16:21:17.212Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "0231-power-of-two/0231-power-of-two.java",
           "sha": "d59204c40ac6b264ab5330525f18444229c0216f",
           "lastSyncedAt": "2026-12-13T16:09:10.776Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "0234-palindrome-linked-list/",
+      "readmePath": "0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0234-palindrome-linked-list.java",
+          "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+          "sha": "a34996c59da4bb16bbf34bebe607b091564f3118",
+          "lastSyncedAt": "2026-12-13T16:21:17.212Z"
         }
       ]
     },
