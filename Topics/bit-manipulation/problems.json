@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-13T16:06:04.206Z",
+  "problems": [
+    {
+      "frontendId": "260",
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "problemName": "0260-single-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
+      "folderPath": "0260-single-number-iii/",
+      "readmePath": "0260-single-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0260-single-number-iii.java",
+          "path": "0260-single-number-iii/0260-single-number-iii.java",
+          "sha": "66bdc10ac77473a6b855080198954a9c1cc54bbf",
+          "lastSyncedAt": "2026-12-13T16:06:04.206Z"
+        }
+      ]
+    }
+  ]
+}
