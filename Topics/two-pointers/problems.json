@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-13T16:10:31.674Z",
+  "updatedAt": "2026-12-13T16:11:32.560Z",
   "problems": [
     {
       "frontendId": "189",
@@ -44,6 +44,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java",
           "sha": "3737f61f79dc99ef8fd11ae5e405a90fecd754d2",
           "lastSyncedAt": "2026-12-13T16:10:31.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "problemName": "0455-assign-cookies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/assign-cookies/",
+      "folderPath": "0455-assign-cookies/",
+      "readmePath": "0455-assign-cookies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0455-assign-cookies.java",
+          "path": "0455-assign-cookies/0455-assign-cookies.java",
+          "sha": "b3385c11669d4e0281de76e0efd43e106eb015bd",
+          "lastSyncedAt": "2026-12-13T16:11:32.560Z"
         }
       ]
     }
