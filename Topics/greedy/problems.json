@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-13T16:18:01.830Z",
+  "updatedAt": "2026-12-13T16:22:43.912Z",
   "problems": [
     {
       "frontendId": "55",
@@ -84,6 +84,26 @@
           "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.java",
           "sha": "b3ea3e403a07fea70249260e3acdc56acb551ec7",
           "lastSyncedAt": "2026-12-13T16:18:01.830Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2706",
+      "title": "Buy Two Chocolates",
+      "slug": "buy-two-chocolates",
+      "problemName": "2706-buy-two-chocolates",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/buy-two-chocolates/",
+      "folderPath": "2706-buy-two-chocolates/",
+      "readmePath": "2706-buy-two-chocolates/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2706-buy-two-chocolates.java",
+          "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.java",
+          "sha": "6f59351478be200c906f606bd30f7570f38110cc",
+          "lastSyncedAt": "2026-12-13T16:22:43.912Z"
         }
       ]
     }
