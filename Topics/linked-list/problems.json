@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-13T16:20:39.938Z",
+  "updatedAt": "2026-12-13T16:21:09.225Z",
   "problems": [
     {
       "frontendId": "2",
@@ -164,6 +164,26 @@
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.java",
           "sha": "729ad44b808597ebba2c15cd4e1954939bc5965a",
           "lastSyncedAt": "2026-12-13T16:06:15.468Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "328",
+      "title": "Odd Even Linked List",
+      "slug": "odd-even-linked-list",
+      "problemName": "0328-odd-even-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/odd-even-linked-list/",
+      "folderPath": "0328-odd-even-linked-list/",
+      "readmePath": "0328-odd-even-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0328-odd-even-linked-list.java",
+          "path": "0328-odd-even-linked-list/0328-odd-even-linked-list.java",
+          "sha": "529f1d632482d5fabc3e4def05fdbea72db1f7d4",
+          "lastSyncedAt": "2026-12-13T16:21:09.225Z"
         }
       ]
     }
