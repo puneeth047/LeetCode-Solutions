@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-13T16:09:51.336Z",
+  "updatedAt": "2026-12-13T16:10:13.650Z",
   "problems": [
     {
       "frontendId": "56",
@@ -64,6 +64,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "a2aed57eb2a6796d058ee8e476938dc176538862",
           "lastSyncedAt": "2026-12-13T16:08:47.429Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "435",
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "problemName": "0435-non-overlapping-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "folderPath": "0435-non-overlapping-intervals/",
+      "readmePath": "0435-non-overlapping-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0435-non-overlapping-intervals.java",
+          "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.java",
+          "sha": "6408b6df5b6837401b250048b47c974e317b648d",
+          "lastSyncedAt": "2026-12-13T16:10:13.650Z"
         }
       ]
     }
