@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:14:21.052Z",
+  "updatedAt": "2026-12-13T16:14:30.678Z",
   "problems": [
     {
       "frontendId": "33",
@@ -164,6 +164,26 @@
           "path": "0057-insert-interval/0057-insert-interval.java",
           "sha": "93b38a046c98df92bc5b1a5e4e194b258c393c58",
           "lastSyncedAt": "2026-12-13T16:10:07.095Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "0066-plus-one/",
+      "readmePath": "0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "0066-plus-one/0066-plus-one.java",
+          "sha": "259621ded84e54b17a98b75912c8d1885f0c988b",
+          "lastSyncedAt": "2026-12-13T16:14:30.678Z"
         }
       ]
     },
