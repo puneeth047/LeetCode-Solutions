@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T13:25:50.194Z",
+  "updatedAt": "2026-12-17T12:31:29.857Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0014-longest-common-prefix.java",
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.java",
           "sha": "3c29451fe820b1f3a080cd67b1d2d7f949ac4ece",
-          "lastSyncedAt": "2026-12-13T16:17:46.680Z"
+          "lastSyncedAt": "2026-12-17T12:31:29.857Z"
         }
       ]
     },
