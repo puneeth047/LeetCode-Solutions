@@ -250,11 +250,12 @@
 
 </details>
 
-<details><summary><b>Hash Table</b> (19)</summary>
+<details><summary><b>Hash Table</b> (20)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0001-two-sum](./0001-two-sum) | Easy |
+| [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters) | Medium |
 | [0013-roman-to-integer](./0013-roman-to-integer) | Easy |
 | [0037-sudoku-solver](./0037-sudoku-solver) | Hard |
 | [0138-copy-list-with-random-pointer](./0138-copy-list-with-random-pointer) | Medium |
@@ -427,10 +428,11 @@
 
 </details>
 
-<details><summary><b>Sliding Window</b> (1)</summary>
+<details><summary><b>Sliding Window</b> (2)</summary>
 
 | Problem | Difficulty |
 |---|---|
+| [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](./1423-maximum-points-you-can-obtain-from-cards) | Medium |
 
 </details>
@@ -467,10 +469,11 @@
 
 </details>
 
-<details><summary><b>String</b> (19)</summary>
+<details><summary><b>String</b> (20)</summary>
 
 | Problem | Difficulty |
 |---|---|
+| [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters) | Medium |
 | [0013-roman-to-integer](./0013-roman-to-integer) | Easy |
 | [0014-longest-common-prefix](./0014-longest-common-prefix) | Easy |
 | [0020-valid-parentheses](./0020-valid-parentheses) | Easy |

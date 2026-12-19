@@ -14,6 +14,14 @@
    "Recursion"
   ]
  },
+ "0003-longest-substring-without-repeating-characters": {
+  "difficulty": "Medium",
+  "topics": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
  "0004-median-of-two-sorted-arrays": {
   "difficulty": "Hard",
   "topics": [
