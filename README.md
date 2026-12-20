@@ -96,8 +96,29 @@ Contains topicwise list of solved problems.
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Greedy
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Sorting
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Prefix Sum
+|  |
+| ------- |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 <!---LeetCode Topics End-->
