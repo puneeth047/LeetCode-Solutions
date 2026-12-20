@@ -727,6 +727,17 @@
    "Bit Manipulation"
   ]
  },
+ "2406-divide-intervals-into-minimum-number-of-groups": {
+  "difficulty": "Medium",
+  "topics": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Prefix Sum"
+  ]
+ },
  "2706-buy-two-chocolates": {
   "difficulty": "Easy",
   "topics": [

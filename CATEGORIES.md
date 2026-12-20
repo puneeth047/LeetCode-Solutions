@@ -8,7 +8,7 @@
 
 </details>
 
-<details><summary><b>Array</b> (56)</summary>
+<details><summary><b>Array</b> (57)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -63,6 +63,7 @@
 | [1539-kth-missing-positive-number](./1539-kth-missing-positive-number) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](./1662-check-if-two-string-arrays-are-equivalent) | Easy |
 | [1929-concatenation-of-array](./1929-concatenation-of-array) | Easy |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 | [2706-buy-two-chocolates](./2706-buy-two-chocolates) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](./3069-distribute-elements-into-two-arrays-i) | Easy |
 | [3718-smallest-missing-multiple-of-k](./3718-smallest-missing-multiple-of-k) | Easy |
@@ -238,7 +239,7 @@
 
 </details>
 
-<details><summary><b>Greedy</b> (5)</summary>
+<details><summary><b>Greedy</b> (6)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -246,6 +247,7 @@
 | [0435-non-overlapping-intervals](./0435-non-overlapping-intervals) | Medium |
 | [0455-assign-cookies](./0455-assign-cookies) | Easy |
 | [1903-largest-odd-number-in-string](./1903-largest-odd-number-in-string) | Easy |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 | [2706-buy-two-chocolates](./2706-buy-two-chocolates) | Easy |
 
 </details>
@@ -277,12 +279,13 @@
 
 </details>
 
-<details><summary><b>Heap (Priority Queue)</b> (2)</summary>
+<details><summary><b>Heap (Priority Queue)</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) | Hard |
 | [0912-sort-an-array](./0912-sort-an-array) | Medium |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 
 </details>
 
@@ -375,12 +378,13 @@
 
 </details>
 
-<details><summary><b>Prefix Sum</b> (2)</summary>
+<details><summary><b>Prefix Sum</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](./1423-maximum-points-you-can-obtain-from-cards) | Medium |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 
 </details>
 
@@ -437,7 +441,7 @@
 
 </details>
 
-<details><summary><b>Sorting</b> (14)</summary>
+<details><summary><b>Sorting</b> (15)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -453,6 +457,7 @@
 | [0455-assign-cookies](./0455-assign-cookies) | Easy |
 | [0912-sort-an-array](./0912-sort-an-array) | Medium |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) | Easy |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 | [2706-buy-two-chocolates](./2706-buy-two-chocolates) | Easy |
 | [3731-find-missing-elements](./3731-find-missing-elements) | Easy |
 
@@ -520,7 +525,7 @@
 
 </details>
 
-<details><summary><b>Two Pointers</b> (19)</summary>
+<details><summary><b>Two Pointers</b> (20)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -542,6 +547,7 @@
 | [0455-assign-cookies](./0455-assign-cookies) | Easy |
 | [0876-middle-of-the-linked-list](./0876-middle-of-the-linked-list) | Easy |
 | [0977-squares-of-a-sorted-array](./0977-squares-of-a-sorted-array) | Easy |
+| [2406-divide-intervals-into-minimum-number-of-groups](./2406-divide-intervals-into-minimum-number-of-groups) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](./3069-distribute-elements-into-two-arrays-i) | Easy |
 
 </details>
