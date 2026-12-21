@@ -100,10 +100,12 @@ Contains topicwise list of solved problems.
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0344-reverse-string) |
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Greedy
 |  |
@@ -121,4 +123,8 @@ Contains topicwise list of solved problems.
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/puneeth047/LeetCode-Solutions/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/puneeth047/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
