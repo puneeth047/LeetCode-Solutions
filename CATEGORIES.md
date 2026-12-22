@@ -114,6 +114,14 @@
 
 </details>
 
+<details><summary><b>Binary Tree</b> (1)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
+
+</details>
+
 <details><summary><b>Bit Manipulation</b> (11)</summary>
 
 | Problem | Difficulty |
@@ -181,6 +189,14 @@
 | Problem | Difficulty |
 |---|---|
 | [0037-sudoku-solver](./0037-sudoku-solver) | Hard |
+
+</details>
+
+<details><summary><b>Depth-First Search</b> (1)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 
 </details>
 
@@ -463,11 +479,12 @@
 
 </details>
 
-<details><summary><b>Stack</b> (4)</summary>
+<details><summary><b>Stack</b> (5)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0020-valid-parentheses](./0020-valid-parentheses) | Easy |
+| [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 | [0234-palindrome-linked-list](./0234-palindrome-linked-list) | Easy |
 | [1021-remove-outermost-parentheses](./1021-remove-outermost-parentheses) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](./1614-maximum-nesting-depth-of-the-parentheses) | Easy |
@@ -514,6 +531,14 @@
 | Problem | Difficulty |
 |---|---|
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) | Hard |
+
+</details>
+
+<details><summary><b>Tree</b> (1)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 
 </details>
 
