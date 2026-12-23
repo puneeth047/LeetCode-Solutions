@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T17:09:49.938Z",
+  "updatedAt": "2026-12-23T17:10:01.474Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1024,6 +1024,26 @@
           "path": "1929-concatenation-of-array/1929-concatenation-of-array.java",
           "sha": "ba793805f9511eb9e0214208027df070b92a5e0f",
           "lastSyncedAt": "2026-12-14T08:12:38.998Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2406",
+      "title": "Divide Intervals Into Minimum Number of Groups",
+      "slug": "divide-intervals-into-minimum-number-of-groups",
+      "problemName": "2406-divide-intervals-into-minimum-number-of-groups",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-intervals-into-minimum-number-of-groups/",
+      "folderPath": "2406-divide-intervals-into-minimum-number-of-groups/",
+      "readmePath": "2406-divide-intervals-into-minimum-number-of-groups/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2406-divide-intervals-into-minimum-number-of-groups.java",
+          "path": "2406-divide-intervals-into-minimum-number-of-groups/2406-divide-intervals-into-minimum-number-of-groups.java",
+          "sha": "23b08a478b1ba2f68a572afba06449b4e844824c",
+          "lastSyncedAt": "2026-12-23T17:10:01.474Z"
         }
       ]
     },
