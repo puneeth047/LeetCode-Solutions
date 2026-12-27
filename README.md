@@ -5,54 +5,36 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 98 | 52 | 43 | 3 |
+| 1 | 1 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 10 days | 93 |
+| 1 days | 1 days | 1 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
-| 2026-11-06 | 1 |
-| 2026-11-07 | 1 |
-| 2026-11-09 | 1 |
-| 2026-11-10 | 1 |
-| 2026-11-11 | 1 |
-| 2026-11-12 | 1 |
-| 2026-11-15 | 1 |
-| 2026-11-16 | 1 |
-| 2026-11-26 | 1 |
-| 2026-11-27 | 1 |
-| 2026-11-28 | 1 |
-| 2026-12-12 | 1 |
-| 2026-12-13 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 55 | 56% |
-| Binary Search | 19 | 19% |
-| String | 19 | 19% |
-| Hash Table | 18 | 18% |
-| Math | 18 | 18% |
-| Two Pointers | 18 | 18% |
-| Linked List | 13 | 13% |
-| Sorting | 13 | 13% |
-| Bit Manipulation | 11 | 11% |
-| Backtracking | 8 | 8% |
+| Binary Tree | 1 | 100% |
+| Depth-First Search | 1 | 100% |
+| Stack | 1 | 100% |
+| Tree | 1 | 100% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 56 |
+| [Array](Topics/array/) | 57 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 20 |
+| [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 11 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
@@ -60,13 +42,14 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 19 |
+| [Hash Table](Topics/hash-table/) | 20 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Linked List](Topics/linked-list/) | 13 |
 | [Math](Topics/math/) | 18 |
@@ -82,10 +65,11 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 14 |
-| [Stack](Topics/stack/) | 4 |
+| [Stack](Topics/stack/) | 6 |
 | [String](Topics/string/) | 19 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
+| [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 19 |
 <!---LeetHub Summary End-->
