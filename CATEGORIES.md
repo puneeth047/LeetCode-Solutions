@@ -114,12 +114,13 @@
 
 </details>
 
-<details><summary><b>Binary Tree</b> (2)</summary>
+<details><summary><b>Binary Tree</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 | [0144-binary-tree-preorder-traversal](./0144-binary-tree-preorder-traversal) | Easy |
+| [0145-binary-tree-postorder-traversal](./0145-binary-tree-postorder-traversal) | Easy |
 
 </details>
 
@@ -193,12 +194,13 @@
 
 </details>
 
-<details><summary><b>Depth-First Search</b> (2)</summary>
+<details><summary><b>Depth-First Search</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 | [0144-binary-tree-preorder-traversal](./0144-binary-tree-preorder-traversal) | Easy |
+| [0145-binary-tree-postorder-traversal](./0145-binary-tree-postorder-traversal) | Easy |
 
 </details>
 
@@ -481,13 +483,14 @@
 
 </details>
 
-<details><summary><b>Stack</b> (6)</summary>
+<details><summary><b>Stack</b> (7)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0020-valid-parentheses](./0020-valid-parentheses) | Easy |
 | [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 | [0144-binary-tree-preorder-traversal](./0144-binary-tree-preorder-traversal) | Easy |
+| [0145-binary-tree-postorder-traversal](./0145-binary-tree-postorder-traversal) | Easy |
 | [0234-palindrome-linked-list](./0234-palindrome-linked-list) | Easy |
 | [1021-remove-outermost-parentheses](./1021-remove-outermost-parentheses) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](./1614-maximum-nesting-depth-of-the-parentheses) | Easy |
@@ -537,12 +540,13 @@
 
 </details>
 
-<details><summary><b>Tree</b> (2)</summary>
+<details><summary><b>Tree</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal) | Easy |
 | [0144-binary-tree-preorder-traversal](./0144-binary-tree-preorder-traversal) | Easy |
+| [0145-binary-tree-postorder-traversal](./0145-binary-tree-postorder-traversal) | Easy |
 
 </details>
 
