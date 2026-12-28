@@ -5,26 +5,29 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 1 | 1 | 0 | 0 |
+| 2 | 2 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 1 |
+| 2 days | 2 days | 2 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Binary Tree | 1 | 100% |
-| Depth-First Search | 1 | 100% |
-| Stack | 1 | 100% |
-| Tree | 1 | 100% |
+| Binary Tree | 1 | 50% |
+| Bit Manipulation | 1 | 50% |
+| Depth-First Search | 1 | 50% |
+| Divide and Conquer | 1 | 50% |
+| Stack | 1 | 50% |
+| Tree | 1 | 50% |
 
 ## Topics
 
@@ -35,7 +38,7 @@ Contains topicwise list of solved problems.
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 11 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 12 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 4 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
@@ -43,7 +46,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 7 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 8 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
