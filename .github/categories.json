@@ -405,6 +405,13 @@
    "Two Pointers"
   ]
  },
+ "0190-reverse-bits": {
+  "difficulty": "Easy",
+  "topics": [
+   "Divide and Conquer",
+   "Bit Manipulation"
+  ]
+ },
  "0191-number-of-1-bits": {
   "difficulty": "Easy",
   "topics": [

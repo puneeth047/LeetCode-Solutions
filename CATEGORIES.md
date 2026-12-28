@@ -124,7 +124,7 @@
 
 </details>
 
-<details><summary><b>Bit Manipulation</b> (11)</summary>
+<details><summary><b>Bit Manipulation</b> (12)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -133,6 +133,7 @@
 | [0090-subsets-ii](./0090-subsets-ii) | Medium |
 | [0136-single-number](./0136-single-number) | Easy |
 | [0137-single-number-ii](./0137-single-number-ii) | Medium |
+| [0190-reverse-bits](./0190-reverse-bits) | Easy |
 | [0191-number-of-1-bits](./0191-number-of-1-bits) | Easy |
 | [0231-power-of-two](./0231-power-of-two) | Easy |
 | [0260-single-number-iii](./0260-single-number-iii) | Medium |
@@ -204,7 +205,7 @@
 
 </details>
 
-<details><summary><b>Divide and Conquer</b> (7)</summary>
+<details><summary><b>Divide and Conquer</b> (8)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -212,6 +213,7 @@
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists) | Hard |
 | [0148-sort-list](./0148-sort-list) | Medium |
 | [0169-majority-element](./0169-majority-element) | Easy |
+| [0190-reverse-bits](./0190-reverse-bits) | Easy |
 | [0191-number-of-1-bits](./0191-number-of-1-bits) | Easy |
 | [0240-search-a-2d-matrix-ii](./0240-search-a-2d-matrix-ii) | Medium |
 | [0912-sort-an-array](./0912-sort-an-array) | Medium |
