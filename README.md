@@ -5,29 +5,45 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 2 | 0 | 0 |
+| 100 | 53 | 44 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 2 |
+| 1 days | 10 days | 95 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-27 | 1 |
-| 2026-12-28 | 1 |
+| 2026-11-07 | 1 |
+| 2026-11-09 | 1 |
+| 2026-11-10 | 1 |
+| 2026-11-11 | 1 |
+| 2026-11-12 | 1 |
+| 2026-11-15 | 1 |
+| 2026-11-16 | 1 |
+| 2026-11-26 | 1 |
+| 2026-11-27 | 1 |
+| 2026-11-28 | 1 |
+| 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
+| 2026-12-22 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Binary Tree | 1 | 50% |
-| Bit Manipulation | 1 | 50% |
-| Depth-First Search | 1 | 50% |
-| Divide and Conquer | 1 | 50% |
-| Stack | 1 | 50% |
-| Tree | 1 | 50% |
+| Array | 55 | 55% |
+| String | 20 | 20% |
+| Binary Search | 19 | 19% |
+| Hash Table | 19 | 19% |
+| Math | 18 | 18% |
+| Two Pointers | 18 | 18% |
+| Linked List | 13 | 13% |
+| Sorting | 13 | 13% |
+| Bit Manipulation | 11 | 11% |
+| Backtracking | 8 | 8% |
 
 ## Topics
 
@@ -52,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 3 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 20 |
+| [Hash Table](Topics/hash-table/) | 21 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Linked List](Topics/linked-list/) | 13 |
 | [Math](Topics/math/) | 18 |
@@ -66,10 +82,10 @@ Contains topicwise list of solved problems.
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
 | [Simulation](Topics/simulation/) | 5 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 6 |
-| [String](Topics/string/) | 20 |
+| [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
