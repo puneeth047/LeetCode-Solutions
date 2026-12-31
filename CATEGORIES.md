@@ -274,7 +274,7 @@
 
 </details>
 
-<details><summary><b>Hash Table</b> (20)</summary>
+<details><summary><b>Hash Table</b> (21)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -295,6 +295,7 @@
 | [0350-intersection-of-two-arrays-ii](./0350-intersection-of-two-arrays-ii) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](./0448-find-all-numbers-disappeared-in-an-array) | Easy |
 | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k) | Medium |
+| [1358-number-of-substrings-containing-all-three-characters](./1358-number-of-substrings-containing-all-three-characters) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](./1781-sum-of-beauty-of-all-substrings) | Medium |
 | [3718-smallest-missing-multiple-of-k](./3718-smallest-missing-multiple-of-k) | Easy |
 | [3731-find-missing-elements](./3731-find-missing-elements) | Easy |
@@ -454,11 +455,12 @@
 
 </details>
 
-<details><summary><b>Sliding Window</b> (2)</summary>
+<details><summary><b>Sliding Window</b> (3)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0003-longest-substring-without-repeating-characters](./0003-longest-substring-without-repeating-characters) | Medium |
+| [1358-number-of-substrings-containing-all-three-characters](./1358-number-of-substrings-containing-all-three-characters) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](./1423-maximum-points-you-can-obtain-from-cards) | Medium |
 
 </details>
@@ -499,7 +501,7 @@
 
 </details>
 
-<details><summary><b>String</b> (20)</summary>
+<details><summary><b>String</b> (21)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -519,6 +521,7 @@
 | [0709-to-lower-case](./0709-to-lower-case) | Easy |
 | [0796-rotate-string](./0796-rotate-string) | Easy |
 | [1021-remove-outermost-parentheses](./1021-remove-outermost-parentheses) | Easy |
+| [1358-number-of-substrings-containing-all-three-characters](./1358-number-of-substrings-containing-all-three-characters) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](./1614-maximum-nesting-depth-of-the-parentheses) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](./1662-check-if-two-string-arrays-are-equivalent) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](./1781-sum-of-beauty-of-all-substrings) | Medium |

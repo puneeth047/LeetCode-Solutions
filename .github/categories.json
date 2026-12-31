@@ -688,6 +688,14 @@
    "Binary Search"
   ]
  },
+ "1358-number-of-substrings-containing-all-three-characters": {
+  "difficulty": "Medium",
+  "topics": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
  "1423-maximum-points-you-can-obtain-from-cards": {
   "difficulty": "Medium",
   "topics": [
