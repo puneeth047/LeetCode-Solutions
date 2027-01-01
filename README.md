@@ -5,52 +5,39 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 53 | 44 | 3 |
+| 3 | 3 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 95 |
+| 1 days | 2 days | 3 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-07 | 1 |
-| 2026-11-09 | 1 |
-| 2026-11-10 | 1 |
-| 2026-11-11 | 1 |
-| 2026-11-12 | 1 |
-| 2026-11-15 | 1 |
-| 2026-11-16 | 1 |
-| 2026-11-26 | 1 |
-| 2026-11-27 | 1 |
-| 2026-11-28 | 1 |
-| 2026-12-12 | 1 |
-| 2026-12-13 | 1 |
-| 2026-12-22 | 1 |
-| 2026-12-31 | 1 |
+| 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 55 | 55% |
-| String | 20 | 20% |
-| Binary Search | 19 | 19% |
-| Hash Table | 19 | 19% |
-| Math | 18 | 18% |
-| Two Pointers | 18 | 18% |
-| Linked List | 13 | 13% |
-| Sorting | 13 | 13% |
-| Bit Manipulation | 11 | 11% |
-| Backtracking | 8 | 8% |
+| Stack | 2 | 67% |
+| Array | 1 | 33% |
+| Binary Tree | 1 | 33% |
+| Bit Manipulation | 1 | 33% |
+| Depth-First Search | 1 | 33% |
+| Divide and Conquer | 1 | 33% |
+| Simulation | 1 | 33% |
+| Tree | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 57 |
+| [Array](Topics/array/) | 58 |
 | [Backtracking](Topics/backtracking/) | 8 |
 | [Binary Search](Topics/binary-search/) | 20 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
@@ -81,10 +68,10 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 2 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
-| [Simulation](Topics/simulation/) | 5 |
+| [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 14 |
-| [Stack](Topics/stack/) | 6 |
+| [Stack](Topics/stack/) | 7 |
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
