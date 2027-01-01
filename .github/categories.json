@@ -609,6 +609,14 @@
    "Simulation"
   ]
  },
+ "0682-baseball-game": {
+  "difficulty": "Easy",
+  "topics": [
+   "Array",
+   "Stack",
+   "Simulation"
+  ]
+ },
  "0709-to-lower-case": {
   "difficulty": "Easy",
   "topics": [

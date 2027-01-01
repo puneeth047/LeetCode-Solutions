@@ -8,7 +8,7 @@
 
 </details>
 
-<details><summary><b>Array</b> (57)</summary>
+<details><summary><b>Array</b> (58)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -52,6 +52,7 @@
 | [0455-assign-cookies](./0455-assign-cookies) | Easy |
 | [0540-single-element-in-a-sorted-array](./0540-single-element-in-a-sorted-array) | Medium |
 | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k) | Medium |
+| [0682-baseball-game](./0682-baseball-game) | Easy |
 | [0812-largest-triangle-area](./0812-largest-triangle-area) | Easy |
 | [0875-koko-eating-bananas](./0875-koko-eating-bananas) | Medium |
 | [0912-sort-an-array](./0912-sort-an-array) | Medium |
@@ -443,12 +444,13 @@
 
 </details>
 
-<details><summary><b>Simulation</b> (5)</summary>
+<details><summary><b>Simulation</b> (6)</summary>
 
 | Problem | Difficulty |
 |---|---|
 | [0067-add-binary](./0067-add-binary) | Medium |
 | [0657-robot-return-to-origin](./0657-robot-return-to-origin) | Easy |
+| [0682-baseball-game](./0682-baseball-game) | Easy |
 | [1929-concatenation-of-array](./1929-concatenation-of-array) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](./3069-distribute-elements-into-two-arrays-i) | Easy |
 | [4020-elevator-requests-i](./4020-elevator-requests-i) | Easy |
@@ -487,7 +489,7 @@
 
 </details>
 
-<details><summary><b>Stack</b> (7)</summary>
+<details><summary><b>Stack</b> (8)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -496,6 +498,7 @@
 | [0144-binary-tree-preorder-traversal](./0144-binary-tree-preorder-traversal) | Easy |
 | [0145-binary-tree-postorder-traversal](./0145-binary-tree-postorder-traversal) | Easy |
 | [0234-palindrome-linked-list](./0234-palindrome-linked-list) | Easy |
+| [0682-baseball-game](./0682-baseball-game) | Easy |
 | [1021-remove-outermost-parentheses](./1021-remove-outermost-parentheses) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](./1614-maximum-nesting-depth-of-the-parentheses) | Easy |
 
